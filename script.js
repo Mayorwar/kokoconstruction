@@ -1,5 +1,5 @@
 /**
- * Koko Construction Company — Liquid Glass & Real-Time UI Logic
+ * Koko Prime Developments — Liquid Glass & Real-Time UI Logic
  * - Live Nigeria (WAT / Africa/Lagos) clock & office/site operational status
  * - Interactive Liquid Glass specular reflection tracking on cards
  * - Responsive mobile drawer navigation with Esc key support
